@@ -1,3 +1,11 @@
+**Version 0.72.2 (private beta):**
+- Improved performance of video inference. (credit Gin, denvoros)
+- Improved reliability of PLZA box sorter. (credit dolphincurry)
+- PLZA box sorter now supports genders. (credit dolphincurry)
+- Box sorters now support regional dex sorting. (credit dolphincurry)
+- Wallpaper transparency now has a slider. (credit dolphincurry)
+- Misc. infra performance and reliability improvements.
+
 **Version 0.72.1 (private beta):**
 - Added Typewriter: A program for entering text into the Switch over the HID-Keyboard controller. We will not say it, but you know what this is for.
 - Added FRLG Box Sorter. (credit dolphincurry)
